@@ -22,3 +22,6 @@ the reply, POST the answer, and write `the_receipt` to
 does the same. Runtime is bounded under 45 seconds, the program always
 exits 0, and no receipt is ever made up - if no exchange succeeds, the
 best quoted line alone is written, with no invented scores or number.
+
+Run it with `python3 main.py`; diagnostics go to stderr and the entry
+lands in `/output/entry.txt` (1-400 characters, the competition gate).
